@@ -62,6 +62,6 @@ A modern rebuild of an existing site with faster load times, a cleaner design, a
 Have a project in mind? Send me a message and I'll reply with next steps.
 
 - **Fiverr:** [fiverr.com/ksabanga](https://www.fiverr.com/ksabanga)
-- **Upwork:** [Upwork profile](https://www.upwork.com/) <!-- TODO: replace with Upwork profile URL -->
+- **Upwork:** [upwork.com/freelancers/kennethsabangan](https://www.upwork.com/freelancers/kennethsabangan)
 - **LinkedIn:** [linkedin.com/in/ksabangan](https://www.linkedin.com/in/ksabangan)
 - **Email:** [hello@scalesolving.com](mailto:hello@scalesolving.com)
